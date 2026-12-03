@@ -3,6 +3,6 @@
 
 ## Getting Started
 ### Installation
-** 1. Prepare the code and the environment**
+**1. Prepare the code and the environment**
 
-** 2. Prepare the dataset **
+**2. Prepare the dataset**
