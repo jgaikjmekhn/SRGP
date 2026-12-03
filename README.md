@@ -7,6 +7,6 @@
 
 **2. Prepare the dataset**
 
-We follow the official MIMIC-CXR dataset split used in Generating Radiology Reports via Memory-driven Transformer (Chen et al., 2020).
+We follow the official MIMIC-CXR dataset split used in *Generating Radiology Reports via Memory-driven Transformer* (Chen et al., 2020). In that study, samples without corresponding radiology reports were excluded.
 
-Samples without corresponding radiology reports are excluded. We also exclude reports that do not contain both the Findings and Impression sections.
+In addition, we exclude reports that do not contain both the findings and impression sections.
