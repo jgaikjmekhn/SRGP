@@ -1,3 +1,13 @@
+"""
+This file is based in part on code from the MIMIC-CXR repository.
+
+Original repository:
+https://github.com/MIT-LCP/mimic-cxr
+
+Copyright (c) 2019 MIT Laboratory for Computational Physiology.
+Licensed under the MIT License.
+"""
+
 import re
 
 def section_text(text):
