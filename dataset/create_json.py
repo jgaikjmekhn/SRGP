@@ -7,13 +7,12 @@ from sections_parser import section_text, custom_mimic_cxr_rules
 
 MIMIC-CXR_ROOT = "Enter your MIMIC-CXR path"
 OUTPUT_PATH = "Enter your output json file path"
-metadata_path = "Enter your MIMIC-CXR metadata.csv path"
-split_path = "Enter your MIMIC-CXR split.csv path"
+METADATA_PATH = "Enter your MIMIC-CXR metadata.csv path"
+SPLIT_PATH = "Enter your MIMIC-CXR split.csv path"
 
-metadata = pd.read_csv(metadata_path)
-split_df = pd.read_csv(split_path)
+metadata = pd.read_csv(METADATA_PATH)
+split_df = pd.read_csv(SPLIT_PATH)
 
-# split CSV を基準に結合 -> split CSV の行順が保たれる
 df = split_df[["dicom_id", "split"]].merge(
     metadata[["dicom_id", "subject_id", "study_id"]],
     on="dicom_id",
