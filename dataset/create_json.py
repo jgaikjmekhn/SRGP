@@ -6,7 +6,7 @@ from tqdm import tqdm
 from sections_parser import section_text, custom_mimic_cxr_rules
 
 MIMIC-CXR_ROOT = "Enter your MIMIC-CXR path"
-OUTPUT_PATH = "Enter your output json file path"
+OUTPUT_PATH = "mimic_annotation.json"
 METADATA_PATH = "Enter your MIMIC-CXR metadata.csv path"
 SPLIT_PATH = "Enter your MIMIC-CXR split.csv path"
 
@@ -52,7 +52,7 @@ def clean(t):
 
 def load_report_raw(subject_id, study_id):
     path = os.path.join(
-        REPORT_ROOT,
+        MIMIC-CXR_ROOT,
         "files",
         "p" + str(subject_id)[:2],
         "p" + str(subject_id),
